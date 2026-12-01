@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+secrets.dat
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+*.log
+.pytest_cache/
+build/
+dist/
+Output/
+*.tmp
